@@ -127,3 +127,906 @@ Import traces:
     ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
 
 https://nextjs.org/docs/messages/module-not-found
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module '@tailwindcss/postcss'
+Require stack:
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[root-of-the-server]__09488759._.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[turbopack]_runtime.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\postcss.js
+    [at Module._resolveFilename (node:internal/modules/cjs/loader:1048:15)]
+    [at Module._load (node:internal/modules/cjs/loader:901:27)]
+    [at Module.require (node:internal/modules/cjs/loader:1115:19)]
+    [at require (node:internal/modules/helpers:130:18)]
+    [at <anonymous> (turbopack:///[turbopack-node]/transforms/postcss.ts:49:25)]
+    [at <anonymous>]
+    [at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20)]
+
+Import trace:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/app/globals.css [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/app/layout.tsx [Server Component]
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 | import Link from 'next/link';
+  3 | import { Project } from '@/data/dummyData';
+> 4 | import { Heart } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { useAppDispatch, useAppSelector } from '../shared/ReduxProvider';
+  6 | import { toggleFavorite } from '@/redux/features/designSlice';
+  7 | import Button from '../ui/Button';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/GalleryPreview.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { DESIGN_STYLES } from '@/data/dummyData';
+  5 | import { useState } from 'react';
+> 6 | import { ChevronLeft, ChevronRight } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const DesignStyles = () => {
+  9 |   const [currentIndex, setCurrentIndex] = useState(0);
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx:3:1
+Module not found: Can't resolve 'lucide-react'
+  1 | // /src/components/sections/Services.tsx
+  2 | import { SERVICES } from '@/data/dummyData';
+> 3 | import { Lightbulb, LayoutGrid, Sofa, Home } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | // Helper function to map dummy icon names to Lucide icons
+  6 | const getServiceIcon = (iconName: string) => {
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 |
+  3 | import Link from 'next/link';
+> 4 | import { Facebook, Instagram, Twitter } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Footer = () => {
+  7 |   return (
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import Link from 'next/link';
+  5 | import { useState } from 'react';
+> 6 | import { Menu, X, User, LogOut } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import ThemeToggle from './ThemeToggle';
+  8 | import Button from '../ui/Button';
+  9 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { toggleTheme } from '@/redux/features/themeSlice';
+  5 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+> 6 | import { Moon, Sun } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const ThemeToggle = () => {
+  9 |   const dispatch = useAppDispatch();
+
+Import traces:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module '@tailwindcss/postcss'
+Require stack:
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[root-of-the-server]__09488759._.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[turbopack]_runtime.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\postcss.js
+    [at Module._resolveFilename (node:internal/modules/cjs/loader:1048:15)]
+    [at Module._load (node:internal/modules/cjs/loader:901:27)]
+    [at Module.require (node:internal/modules/cjs/loader:1115:19)]
+    [at require (node:internal/modules/helpers:130:18)]
+    [at <anonymous> (turbopack:///[turbopack-node]/transforms/postcss.ts:49:25)]
+    [at <anonymous>]
+    [at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20)]
+
+Import trace:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/app/globals.css [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/app/layout.tsx [Server Component]
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 | import Link from 'next/link';
+  3 | import { Project } from '@/data/dummyData';
+> 4 | import { Heart } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { useAppDispatch, useAppSelector } from '../shared/ReduxProvider';
+  6 | import { toggleFavorite } from '@/redux/features/designSlice';
+  7 | import Button from '../ui/Button';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/GalleryPreview.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { DESIGN_STYLES } from '@/data/dummyData';
+  5 | import { useState } from 'react';
+> 6 | import { ChevronLeft, ChevronRight } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const DesignStyles = () => {
+  9 |   const [currentIndex, setCurrentIndex] = useState(0);
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx:3:1
+Module not found: Can't resolve 'lucide-react'
+  1 | // /src/components/sections/Services.tsx
+  2 | import { SERVICES } from '@/data/dummyData';
+> 3 | import { Lightbulb, LayoutGrid, Sofa, Home } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | // Helper function to map dummy icon names to Lucide icons
+  6 | const getServiceIcon = (iconName: string) => {
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 |
+  3 | import Link from 'next/link';
+> 4 | import { Facebook, Instagram, Twitter } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Footer = () => {
+  7 |   return (
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import Link from 'next/link';
+  5 | import { useState } from 'react';
+> 6 | import { Menu, X, User, LogOut } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import ThemeToggle from './ThemeToggle';
+  8 | import Button from '../ui/Button';
+  9 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:21.102] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { toggleTheme } from '@/redux/features/themeSlice';
+  5 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+> 6 | import { Moon, Sun } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const ThemeToggle = () => {
+  9 |   const dispatch = useAppDispatch();
+
+Import traces:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:22.084] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module '@tailwindcss/postcss'
+Require stack:
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[root-of-the-server]__09488759._.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[turbopack]_runtime.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\postcss.js
+    [at Module._resolveFilename (node:internal/modules/cjs/loader:1048:15)]
+    [at Module._load (node:internal/modules/cjs/loader:901:27)]
+    [at Module.require (node:internal/modules/cjs/loader:1115:19)]
+    [at require (node:internal/modules/helpers:130:18)]
+    [at <anonymous> (turbopack:///[turbopack-node]/transforms/postcss.ts:49:25)]
+    [at <anonymous>]
+    [at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20)]
+
+Import trace:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/app/globals.css [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/app/layout.tsx [Server Component]
+[00:21:22.084] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 | import Link from 'next/link';
+  3 | import { Project } from '@/data/dummyData';
+> 4 | import { Heart } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { useAppDispatch, useAppSelector } from '../shared/ReduxProvider';
+  6 | import { toggleFavorite } from '@/redux/features/designSlice';
+  7 | import Button from '../ui/Button';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/GalleryPreview.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:22.084] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { DESIGN_STYLES } from '@/data/dummyData';
+  5 | import { useState } from 'react';
+> 6 | import { ChevronLeft, ChevronRight } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const DesignStyles = () => {
+  9 |   const [currentIndex, setCurrentIndex] = useState(0);
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:22.084] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx:3:1
+Module not found: Can't resolve 'lucide-react'
+  1 | // /src/components/sections/Services.tsx
+  2 | import { SERVICES } from '@/data/dummyData';
+> 3 | import { Lightbulb, LayoutGrid, Sofa, Home } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | // Helper function to map dummy icon names to Lucide icons
+  6 | const getServiceIcon = (iconName: string) => {
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:22.084] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 |
+  3 | import Link from 'next/link';
+> 4 | import { Facebook, Instagram, Twitter } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Footer = () => {
+  7 |   return (
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:22.084] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import Link from 'next/link';
+  5 | import { useState } from 'react';
+> 6 | import { Menu, X, User, LogOut } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import ThemeToggle from './ThemeToggle';
+  8 | import Button from '../ui/Button';
+  9 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:22.084] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { toggleTheme } from '@/redux/features/themeSlice';
+  5 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+> 6 | import { Moon, Sun } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const ThemeToggle = () => {
+  9 |   const dispatch = useAppDispatch();
+
+Import traces:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:32.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module '@tailwindcss/postcss'
+Require stack:
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[root-of-the-server]__09488759._.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[turbopack]_runtime.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\postcss.js
+    [at Module._resolveFilename (node:internal/modules/cjs/loader:1048:15)]
+    [at Module._load (node:internal/modules/cjs/loader:901:27)]
+    [at Module.require (node:internal/modules/cjs/loader:1115:19)]
+    [at require (node:internal/modules/helpers:130:18)]
+    [at <anonymous> (turbopack:///[turbopack-node]/transforms/postcss.ts:49:25)]
+    [at <anonymous>]
+    [at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20)]
+
+Import trace:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/app/globals.css [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/app/layout.tsx [Server Component]
+[00:21:32.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 | import Link from 'next/link';
+  3 | import { Project } from '@/data/dummyData';
+> 4 | import { Heart } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { useAppDispatch, useAppSelector } from '../shared/ReduxProvider';
+  6 | import { toggleFavorite } from '@/redux/features/designSlice';
+  7 | import Button from '../ui/Button';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/GalleryPreview.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:32.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { DESIGN_STYLES } from '@/data/dummyData';
+  5 | import { useState } from 'react';
+> 6 | import { ChevronLeft, ChevronRight } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const DesignStyles = () => {
+  9 |   const [currentIndex, setCurrentIndex] = useState(0);
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:32.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx:3:1
+Module not found: Can't resolve 'lucide-react'
+  1 | // /src/components/sections/Services.tsx
+  2 | import { SERVICES } from '@/data/dummyData';
+> 3 | import { Lightbulb, LayoutGrid, Sofa, Home } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | // Helper function to map dummy icon names to Lucide icons
+  6 | const getServiceIcon = (iconName: string) => {
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:32.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 |
+  3 | import Link from 'next/link';
+> 4 | import { Facebook, Instagram, Twitter } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Footer = () => {
+  7 |   return (
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:32.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import Link from 'next/link';
+  5 | import { useState } from 'react';
+> 6 | import { Menu, X, User, LogOut } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import ThemeToggle from './ThemeToggle';
+  8 | import Button from '../ui/Button';
+  9 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:32.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { toggleTheme } from '@/redux/features/themeSlice';
+  5 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+> 6 | import { Moon, Sun } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const ThemeToggle = () => {
+  9 |   const dispatch = useAppDispatch();
+
+Import traces:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:50.079] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module '@tailwindcss/postcss'
+Require stack:
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[root-of-the-server]__09488759._.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[turbopack]_runtime.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\postcss.js
+    [at Module._resolveFilename (node:internal/modules/cjs/loader:1048:15)]
+    [at Module._load (node:internal/modules/cjs/loader:901:27)]
+    [at Module.require (node:internal/modules/cjs/loader:1115:19)]
+    [at require (node:internal/modules/helpers:130:18)]
+    [at <anonymous> (turbopack:///[turbopack-node]/transforms/postcss.ts:49:25)]
+    [at <anonymous>]
+    [at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20)]
+
+Import trace:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/app/globals.css [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/app/layout.tsx [Server Component]
+[00:21:50.079] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 | import Link from 'next/link';
+  3 | import { Project } from '@/data/dummyData';
+> 4 | import { Heart } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { useAppDispatch, useAppSelector } from '../shared/ReduxProvider';
+  6 | import { toggleFavorite } from '@/redux/features/designSlice';
+  7 | import Button from '../ui/Button';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/GalleryPreview.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:50.079] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { DESIGN_STYLES } from '@/data/dummyData';
+  5 | import { useState } from 'react';
+> 6 | import { ChevronLeft, ChevronRight } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const DesignStyles = () => {
+  9 |   const [currentIndex, setCurrentIndex] = useState(0);
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:50.079] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx:3:1
+Module not found: Can't resolve 'lucide-react'
+  1 | // /src/components/sections/Services.tsx
+  2 | import { SERVICES } from '@/data/dummyData';
+> 3 | import { Lightbulb, LayoutGrid, Sofa, Home } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | // Helper function to map dummy icon names to Lucide icons
+  6 | const getServiceIcon = (iconName: string) => {
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:50.079] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 |
+  3 | import Link from 'next/link';
+> 4 | import { Facebook, Instagram, Twitter } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Footer = () => {
+  7 |   return (
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:50.079] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import Link from 'next/link';
+  5 | import { useState } from 'react';
+> 6 | import { Menu, X, User, LogOut } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import ThemeToggle from './ThemeToggle';
+  8 | import Button from '../ui/Button';
+  9 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:50.079] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { toggleTheme } from '@/redux/features/themeSlice';
+  5 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+> 6 | import { Moon, Sun } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const ThemeToggle = () => {
+  9 |   const dispatch = useAppDispatch();
+
+Import traces:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:57.074] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module '@tailwindcss/postcss'
+Require stack:
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[root-of-the-server]__09488759._.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[turbopack]_runtime.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\postcss.js
+    [at Module._resolveFilename (node:internal/modules/cjs/loader:1048:15)]
+    [at Module._load (node:internal/modules/cjs/loader:901:27)]
+    [at Module.require (node:internal/modules/cjs/loader:1115:19)]
+    [at require (node:internal/modules/helpers:130:18)]
+    [at <anonymous> (turbopack:///[turbopack-node]/transforms/postcss.ts:49:25)]
+    [at <anonymous>]
+    [at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20)]
+
+Import trace:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/app/globals.css [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/app/layout.tsx [Server Component]
+[00:21:57.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 | import Link from 'next/link';
+  3 | import { Project } from '@/data/dummyData';
+> 4 | import { Heart } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { useAppDispatch, useAppSelector } from '../shared/ReduxProvider';
+  6 | import { toggleFavorite } from '@/redux/features/designSlice';
+  7 | import Button from '../ui/Button';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/GalleryPreview.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:57.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { DESIGN_STYLES } from '@/data/dummyData';
+  5 | import { useState } from 'react';
+> 6 | import { ChevronLeft, ChevronRight } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const DesignStyles = () => {
+  9 |   const [currentIndex, setCurrentIndex] = useState(0);
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:57.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx:3:1
+Module not found: Can't resolve 'lucide-react'
+  1 | // /src/components/sections/Services.tsx
+  2 | import { SERVICES } from '@/data/dummyData';
+> 3 | import { Lightbulb, LayoutGrid, Sofa, Home } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | // Helper function to map dummy icon names to Lucide icons
+  6 | const getServiceIcon = (iconName: string) => {
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:57.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 |
+  3 | import Link from 'next/link';
+> 4 | import { Facebook, Instagram, Twitter } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Footer = () => {
+  7 |   return (
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:57.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import Link from 'next/link';
+  5 | import { useState } from 'react';
+> 6 | import { Menu, X, User, LogOut } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import ThemeToggle from './ThemeToggle';
+  8 | import Button from '../ui/Button';
+  9 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:21:57.075] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { toggleTheme } from '@/redux/features/themeSlice';
+  5 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+> 6 | import { Moon, Sun } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const ThemeToggle = () => {
+  9 |   const dispatch = useAppDispatch();
+
+Import traces:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:22:02.090] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module '@tailwindcss/postcss'
+Require stack:
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[root-of-the-server]__09488759._.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\chunks\[turbopack]_runtime.js
+- C:\Users\fshaf\OneDrive\Desktop\Intranine\muse\.next\dev\build\postcss.js
+    [at Module._resolveFilename (node:internal/modules/cjs/loader:1048:15)]
+    [at Module._load (node:internal/modules/cjs/loader:901:27)]
+    [at Module.require (node:internal/modules/cjs/loader:1115:19)]
+    [at require (node:internal/modules/helpers:130:18)]
+    [at <anonymous> (turbopack:///[turbopack-node]/transforms/postcss.ts:49:25)]
+    [at <anonymous>]
+    [at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20)]
+
+Import trace:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/app/globals.css [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/app/layout.tsx [Server Component]
+[00:22:02.090] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 | import Link from 'next/link';
+  3 | import { Project } from '@/data/dummyData';
+> 4 | import { Heart } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { useAppDispatch, useAppSelector } from '../shared/ReduxProvider';
+  6 | import { toggleFavorite } from '@/redux/features/designSlice';
+  7 | import Button from '../ui/Button';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/projects/ProjectCard.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/GalleryPreview.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:22:02.090] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { DESIGN_STYLES } from '@/data/dummyData';
+  5 | import { useState } from 'react';
+> 6 | import { ChevronLeft, ChevronRight } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const DesignStyles = () => {
+  9 |   const [currentIndex, setCurrentIndex] = useState(0);
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/DesignStyles.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:22:02.090] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx:3:1
+Module not found: Can't resolve 'lucide-react'
+  1 | // /src/components/sections/Services.tsx
+  2 | import { SERVICES } from '@/data/dummyData';
+> 3 | import { Lightbulb, LayoutGrid, Sofa, Home } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | // Helper function to map dummy icon names to Lucide icons
+  6 | const getServiceIcon = (iconName: string) => {
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/sections/Services.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:22:02.090] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 |
+  3 | import Link from 'next/link';
+> 4 | import { Facebook, Instagram, Twitter } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Footer = () => {
+  7 |   return (
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Footer.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:22:02.090] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import Link from 'next/link';
+  5 | import { useState } from 'react';
+> 6 | import { Menu, X, User, LogOut } from 'lucide-react';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import ThemeToggle from './ThemeToggle';
+  8 | import Button from '../ui/Button';
+  9 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+
+Import trace:
+  Server Component:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:22:02.090] Browser ERROR   ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import { toggleTheme } from '@/redux/features/themeSlice';
+  5 | import { useAppDispatch, useAppSelector } from './ReduxProvider';
+> 6 | import { Moon, Sun } from 'lucide-react'; // Example icons
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | const ThemeToggle = () => {
+  9 |   const dispatch = useAppDispatch();
+
+Import traces:
+  Client Component Browser:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component Browser]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/ThemeToggle.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Client Component SSR]
+    ./OneDrive/Desktop/Intranine/muse/src/components/shared/Header.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/components/layouts/MainLayout.tsx [Server Component]
+    ./OneDrive/Desktop/Intranine/muse/src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
